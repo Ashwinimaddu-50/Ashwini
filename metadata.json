@@ -1,0 +1,6 @@
+{
+  "name": "APAAR CONNECT",
+  "description": "APAAR ID-Based Student Data Management and Verification Platform for AICTE-Approved Institutions. One Student. One Academic Identity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
